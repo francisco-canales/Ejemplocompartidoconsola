@@ -17,35 +17,35 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = ContadorVoz
-build_property.ProjectDir = C:\Users\Francisco\source\repos\ContadorVoz\ContadorVoz\
+build_property.ProjectDir = C:\Users\Fran\source\repos\Emjemplocompartido\Ejemplocompartidoconsola\ContadorVoz\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 
-[C:/Users/Francisco/source/repos/ContadorVoz/ContadorVoz/App.xaml]
+[C:/Users/Fran/source/repos/Emjemplocompartido/Ejemplocompartidoconsola/ContadorVoz/App.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ContadorVoz.App.xaml
 build_metadata.AdditionalFiles.TargetPath = App.xaml
 build_metadata.AdditionalFiles.RelativePath = App.xaml
 
-[C:/Users/Francisco/source/repos/ContadorVoz/ContadorVoz/AppShell.xaml]
+[C:/Users/Fran/source/repos/Emjemplocompartido/Ejemplocompartidoconsola/ContadorVoz/AppShell.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ContadorVoz.AppShell.xaml
 build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
 build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
 
-[C:/Users/Francisco/source/repos/ContadorVoz/ContadorVoz/MainPage.xaml]
+[C:/Users/Fran/source/repos/Emjemplocompartido/Ejemplocompartidoconsola/ContadorVoz/MainPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ContadorVoz.MainPage.xaml
 build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
 build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
 
-[C:/Users/Francisco/source/repos/ContadorVoz/ContadorVoz/Resources/Styles/Colors.xaml]
+[C:/Users/Fran/source/repos/Emjemplocompartido/Ejemplocompartidoconsola/ContadorVoz/Resources/Styles/Colors.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ContadorVoz.Resources.Styles.Colors.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
 build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
 
-[C:/Users/Francisco/source/repos/ContadorVoz/ContadorVoz/Resources/Styles/Styles.xaml]
+[C:/Users/Fran/source/repos/Emjemplocompartido/Ejemplocompartidoconsola/ContadorVoz/Resources/Styles/Styles.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ContadorVoz.Resources.Styles.Styles.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
